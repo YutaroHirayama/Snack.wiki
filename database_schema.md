@@ -14,7 +14,7 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-## 'channels'
+## `channels`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
