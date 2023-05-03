@@ -19,16 +19,13 @@ Snack, a Slack clone, is a messaging app for users to communicate through channe
 * Logged in users can view all messages of channels and direct messages they are a part of.
 * Logged in users can create a message.
 * Logged in users can edit and delete their own messages.
-
-## 4. Direct Messages
-* Logged in users can create a chat with other users.
-* Logged in users can edit and delete messages they created.
 * Logged in users can add additional users to create a multi-person direct message.
 
-## 5. Replies
+## 4. Threads
+* Logged in users can view replies to messages in a thread.
 * Logged in users can reply to messages of other users in channels and direct messages they are a part of.
 * Logged in user can edit and delete replies they have created.
 
-## 6. Bonus Feature - Likes
-* Logged in users can view likes/dislikes on each message.
-* Logged in users can like/dislike messages created by other users.
+## 5. Reactions
+* Logged in users can view reactions on each message.
+* Logged in users can react to messages created by other users.
