@@ -21,38 +21,44 @@
 | id          | integer   | not null, primary key     |
 | owner_id    | integer   | foreign key               |
 | channel_name| string    |                           |
+| isDM        | boolean   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
 
-## `channel-member`
+## `memberships`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | channel_id  | integer   | not null, foreign key     |
 | user_id     | integer   | not null, foreign key     |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
 
 ## `messages`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| owner_id    | integer   | not null, foreign key     |
+| user_id     | integer   | not null, foreign key     |
 | channel_id  | integer   | not null, foreign key     |
 | message     | string    | not null                  |
 | created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
 
-## `replies`
+## `threads`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| owner_id    | integer   | not null, foreign key     |
+| user_id     | integer   | not null, foreign key     |
 | message_id  | integer   | not null, foreign key     |
-| message     | string    | not null                  |
+| thread_message| string  | not null                  |
 | created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
+
+## `reactions`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| user_id     | integer   | not null, foreign key     |
+| message_id  | integer   | not null, foreign key     |
+| reaction    | string    | not null                  |
