@@ -19,7 +19,7 @@
 | id          | integer   | not null, primary key     |
 | owner_id    | integer   | foreign key               |
 | channel_name| string    |                           |
-| isDM        | boolean   | not null                  |
+| is_dm       | boolean   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
