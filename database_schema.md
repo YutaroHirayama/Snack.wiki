@@ -11,8 +11,6 @@
 | last_name   | string    | not null,                 |
 | email       | string    | not null, indexed, unique |
 | profile_pic | string    |                           |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
 
 ## `channels`
 
